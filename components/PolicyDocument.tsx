@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { motion, useReducedMotion, useScroll, useSpring } from 'motion/react';
 import { ArrowUp } from 'lucide-react';
 import {
@@ -307,13 +308,21 @@ export default function PolicyDocument() {
             </a>
           </p>
 
-          <a
-            href="#top"
-            className="no-print inline-flex items-center gap-1.5 text-sm font-medium text-[#0B7F83] dark:text-[#4CD3D8] hover:text-[#085E61] dark:hover:text-[#7FE3E7] transition-colors duration-150 whitespace-nowrap shrink-0"
-          >
-            <ArrowUp className="w-4 h-4" aria-hidden="true" />
-            <span>Top of policy</span>
-          </a>
+          <div className="no-print flex items-center gap-6">
+            <Link
+              href="/feature-graphic"
+              className="text-sm font-medium text-[#4A6070] dark:text-[#96B0BE] hover:text-[#10283B] dark:hover:text-white underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+            >
+              Feature graphic
+            </Link>
+            <a
+              href="#top"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#0B7F83] dark:text-[#4CD3D8] hover:text-[#085E61] dark:hover:text-[#7FE3E7] transition-colors duration-150 whitespace-nowrap shrink-0"
+            >
+              <ArrowUp className="w-4 h-4" aria-hidden="true" />
+              <span>Top of policy</span>
+            </a>
+          </div>
         </div>
       </footer>
     </div>
