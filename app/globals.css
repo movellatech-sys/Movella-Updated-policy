@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--font-body), "Segoe UI", Arial, sans-serif;
+    background-color: #F5F8F7;
+    color: #10283B;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .dark body {
+    background-color: #0B1924;
+    color: #EBF1F0;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid #E3A02F;
+    outline-offset: 3px;
+  }
+}
+
+@media print {
+  header,
+  aside,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #10283B !important;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+}

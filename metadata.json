@@ -1,0 +1,6 @@
+{
+  "name": "Privacy Policy | Movella Notes | Movellatech (Private) Limited",
+  "description": "Privacy policy for Movella Notes, an Android notes app by Movellatech (Private) Limited.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
